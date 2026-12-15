@@ -125,10 +125,10 @@ deactivate
 
 **Requirements File Contents:**
 The `qwen3_vl_openvino_requirements.txt` includes:
-- `openvino==2026.5.0` - Intel OpenVINO toolkit
-- `optimum==2.3.1` and `optimum-intel==2.4.0` - Hugging Face model conversion tools
-- `nncf==3.5.0` - Neural Network Compression Framework
-- `transformers==5.15.1` - Hugging Face transformers
+- `openvino==2025.4.0` - Intel OpenVINO toolkit
+- `optimum` and `optimum-intel` - Hugging Face model conversion tools
+- `nncf==3.1.0` - Neural Network Compression Framework
+- `transformers==5.0.0` - Hugging Face transformers
 
 **Validated on this host:** the public model download worked without Hugging Face login. If your environment enforces model access control, authenticate before downloading.
 - `qwen-vl-utils==0.0.14` - Qwen VL utilities
