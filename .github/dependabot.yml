@@ -48,14 +48,16 @@ updates:
 
   # uv-managed Python environments
   - package-ecosystem: "uv"
-    directory: "/src/benchmarks/intel-port"
+    directories:
+      - "/src/benchmarks/intel-port"
+      - "/src/pipelines/openclaw-agenticros-demo"
     schedule:
       interval: "monthly"
     cooldown:
       default-days: 7
-    open-pull-requests-limit: 1
+    open-pull-requests-limit: 2
     groups:
-      intel-port-uv:
+      uv-dependencies:
         applies-to: version-updates
         patterns:
           - "*"
@@ -68,7 +70,6 @@ updates:
       - "/src/components/multicam-demo/src/pyrealsense2-ai-demo"
       - "/src/components/ros-kpi/src/benchmark-framework"
       - "/src/libraries/libpcl-oneapi/doc"
-      - "/src/pipelines/openclaw-agenticros-demo/requirements"
     schedule:
       interval: "monthly"
     cooldown:
