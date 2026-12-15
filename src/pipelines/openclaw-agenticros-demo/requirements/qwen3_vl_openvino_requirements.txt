@@ -34,7 +34,7 @@ optimum @ git+https://github.com/huggingface/optimum
 optimum-intel @ git+https://github.com/huggingface/optimum-intel.git@af22fd6ec41fd5fa5c525846778c6c4f9397db21
 optimum-onnx @ git+https://github.com/huggingface/optimum-onnx.git@transformers-v5
 packaging==26.1
-pillow==12.2.0
+pillow==13.0.0
 protobuf==7.34.1
 psutil==7.2.2
 pydot==3.0.4
