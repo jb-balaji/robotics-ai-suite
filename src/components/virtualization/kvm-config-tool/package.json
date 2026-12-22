@@ -18,7 +18,7 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.2.1",
     "license-checker": "^25.0.1",
-    "vite": "^6.4.5"
+    "vite": "^6.4.6"
   },
   "overrides": {
     "brace-expansion": "^1.1.21",
